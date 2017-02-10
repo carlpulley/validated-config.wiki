@@ -7,7 +7,7 @@ git hf release start X.Y.Z
 # Commit and push changes to the release branch
 git hf release finish X.Y.Z
 sbt clean ghpagesPushSite
-sbt publishSigned sonatypeRelease
+sbt release
 ```
 
 Code should now be available from Maven Central at version X.Y.Z.
