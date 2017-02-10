@@ -4,9 +4,10 @@ Once we have merged a set of feature branches into the `develop` branch and are 
 ```
 git hf release start X.Y.Z
 # Edit build.sbt so that version == X.Y.Z
+# Commit and push changes to the release branch
 git hf release finish X.Y.Z
-git clean ghpagesPushSite
-git publishSigned sonatypeRelease
+sbt clean ghpagesPushSite
+sbt publishSigned sonatypeRelease
 ```
 
 Code should now be available from Maven Central at version X.Y.Z.
