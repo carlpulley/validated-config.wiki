@@ -5,6 +5,7 @@ Once we have merged a set of feature branches into the `develop` branch and are 
 git hf release start X.Y.Z
 # Edit build.sbt so that version == X.Y.Z
 # Commit and push changes to the release branch
+# Ensure that Travis CI passes the build
 git hf release finish X.Y.Z
 sbt clean ghpagesPushSite
 sbt release
