@@ -8,7 +8,8 @@ git hf release start X.Y.Z
 # Ensure that Travis CI passes the build
 git hf release finish X.Y.Z
 sbt clean ghpagesPushSite
-sbt release with-defaults
+sbt + publishSigned
+sbt + sonatypeRelease
 ```
 
 Code should now be available from Maven Central at version X.Y.Z.
