@@ -9,7 +9,7 @@ git hf release push
 # Ensure that Travis CI passes the build
 git hf release finish X.Y.Z
 sbt clean ghpagesPushSite
-sbt + publishSigned
+sbt "+ publishSigned"
 sbt sonatypeRelease
 ```
 
